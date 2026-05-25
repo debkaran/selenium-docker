@@ -1,0 +1,876 @@
+1284 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+4519 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+4543 [main] INFO  i.g.b.wdm.online.Downloader -- Downloading https://storage.googleapis.com/chrome-for-testing-public/148.0.7778.178/mac-arm64/chromedriver-mac-arm64.zip
+5953 [main] INFO  i.g.b.wdm.online.Downloader -- Extracting driver from compressed file chromedriver-mac-arm64.zip
+6089 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+307  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+615  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+633  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+559  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+1267 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+1302 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+1184 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+1717 [main] WARN  i.g.b.w.m.SafariDriverManager -- There is no need to manage the driver for the Safari browser (i.e., safaridriver) since it is built-in in Mac OS
+3088 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+5247 [main] WARN  i.g.b.w.m.SafariDriverManager -- There is no need to manage the driver for the Safari browser (i.e., safaridriver) since it is built-in in Mac OS
+2900 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+23619 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+23786 [main] INFO  i.g.b.wdm.online.Downloader -- Downloading https://msedgedriver.microsoft.com/147.0.3912.98/edgedriver_mac64_m1.zip
+31455 [main] INFO  i.g.b.wdm.online.Downloader -- Extracting driver from compressed file edgedriver_mac64_m1.zip
+32012 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+777  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+1467 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+1499 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+305  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+537  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+551  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+271  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+502  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+516  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+362  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+670  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+695  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+441  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+803  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+821  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+328  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+640  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+650  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+500  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+914  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+928  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+325  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+589  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+604  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+279  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+498  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+511  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+289  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+533  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+547  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+296  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+530  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+544  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+19960 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779606321566
+19961 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+380  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+706  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+724  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+12562 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779606372697
+12562 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+565  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+1027 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+1049 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+10850 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779606410406
+10851 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+575  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+1000 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+1013 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+10749 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779606431412
+10749 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+1006 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+915  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+1683 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml
+
+2703 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+2741 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+21473 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779606939224
+21475 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+411  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+724  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml
+
+1255 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+1280 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+15146 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779607125251
+15147 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+15560 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+15605 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+34381 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779607144590
+34383 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+34602 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+34619 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+51453 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779607161611
+51457 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+51743 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+51800 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+68536 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779607178660
+68538 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+1359 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+3650 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+3686 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+3131 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+5035 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+5076 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+1590 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+3056 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+3102 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+307  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+552  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+567  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+289  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+520  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+535  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+261  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+468  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+482  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+335  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+578  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+592  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+319  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+556  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+570  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+468  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+770  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+779  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+280  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+515  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+528  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+307  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+586  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+605  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+7836 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+343  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+656  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+673  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+6089 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+355  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+773  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+799  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+7136 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+1107 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+1889 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/flight-reservation.xml
+
+3025 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+3065 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+18915 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+18995 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+33096 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+33113 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+45839 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+45897 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+2199 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+3994 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+4030 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+15392 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+2922 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+6674 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+6711 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+368  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+640  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+655  [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+2201 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/Library/Caches/JetBrains/IdeaIC2023.1/temp-testng-customsuite.xml
+
+3495 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+3625 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+23085 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779612779752
+23088 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+1139 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+1854 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+3531 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+3587 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+24873 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779612829506
+24877 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+43135 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+43162 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+1815 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+3328 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+4717 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+4760 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+26652 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+26692 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+3316 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+4898 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+6208 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+6293 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+1957 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+2992 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+4146 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+4191 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+49705 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779613094402
+49707 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+49894 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+49917 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+84686 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779613128426
+84695 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+87802 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+87823 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+100477 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779613145263
+100479 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+100601 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 147.0.3912.98 (resolved driver for Edge 147)
+100606 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/147.0.3912.98/msedgedriver
+109626 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779613154160
+109628 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+1520 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2225 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+5149 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+5184 [main] INFO  i.g.b.wdm.online.Downloader -- Downloading https://msedgedriver.microsoft.com/148.0.3967.83/edgedriver_mac64_m1.zip
+6559 [main] INFO  i.g.b.wdm.online.Downloader -- Extracting driver from compressed file edgedriver_mac64_m1.zip
+6870 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+16454 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+26851 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+31260 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+31392 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+37598 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+44462 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+50440 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+50459 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+58270 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+66312 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+2033 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+3345 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+5705 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+5744 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+14575 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+14578 [main] ERROR org.example.util.JSONUtil -- Unable to read test data test-data/flight-reservation/passenger-1.json
+java.nio.file.NoSuchFileException: test-data/flight-reservation/passenger-1.json
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:218)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:422)
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160)
+	at org.example.util.ResourceLoader.getResource(ResourceLoader.java:21)
+	at org.example.util.JSONUtil.getTestData(JSONUtil.java:18)
+	at org.example.tests.flightreservation.FlightReservationTest.setPageObjects(FlightReservationTest.java:19)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+	at org.testng.TestRunner.run(TestRunner.java:612)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:66)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+17741 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+17787 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+22944 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+22968 [main] ERROR org.example.util.JSONUtil -- Unable to read test data test-data/flight-reservation/passenger-2.json
+java.nio.file.NoSuchFileException: test-data/flight-reservation/passenger-2.json
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:218)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:422)
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160)
+	at org.example.util.ResourceLoader.getResource(ResourceLoader.java:21)
+	at org.example.util.JSONUtil.getTestData(JSONUtil.java:18)
+	at org.example.tests.flightreservation.FlightReservationTest.setPageObjects(FlightReservationTest.java:19)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.TestRunner.invokeTestConfigurations(TestRunner.java:657)
+	at org.testng.TestRunner.beforeRun(TestRunner.java:646)
+	at org.testng.TestRunner.run(TestRunner.java:612)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:66)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+26095 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+26166 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+2173 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2952 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+4361 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+4434 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+11013 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+17433 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+21226 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+21266 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+25817 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+32724 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+35565 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+35581 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+41149 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+48188 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+1201 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+2303 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+3836 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+3883 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+11987 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+24186 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779619379908
+24189 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+24789 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+24825 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+30363 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+44281 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779619400022
+44282 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+44790 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+44805 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+51917 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-3.json
+62001 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779619417844
+62002 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+62181 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using msedgedriver 148.0.3967.83 (resolved driver for Edge 148)
+62192 [main] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.edge.driver as /Users/debkaransinghania/.cache/selenium/msedgedriver/mac-arm64/148.0.3967.83/msedgedriver
+65599 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-4.json
+77334 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779619433302
+77336 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+2396 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+3588 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+38830 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+51198 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+57403 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+1820 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2550 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+972  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+1881 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+9148 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+19053 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+25158 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+32621 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+38423 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+49929 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+2957 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+3934 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+19941 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+28120 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+32830 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+39760 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+45787 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+52362 [main] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+1479 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2407 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+11067 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+18683 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+23757 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+32698 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+41663 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+53603 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+7775 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+11229 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+27583 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+49572 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+53033 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+58005 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+65550 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+70428 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+2990 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+5269 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+1201 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+3905 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+33791 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+33792 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+33906 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+55735 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+56199 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+56210 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+3694 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+6971 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+15286 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+33384 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638066105
+33385 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+38050 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+51924 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638084617
+51927 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+55246 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-3.json
+69926 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638101737
+69927 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+78825 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-4.json
+1519 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+2766 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml
+
+15145 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+27069 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638292335
+27070 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+29250 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+41513 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638307207
+41514 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+42989 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-3.json
+54810 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638320649
+54813 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+57433 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-4.json
+76005 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779638341901
+76007 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+1817 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+3036 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+3070 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+3071 [main] INFO  org.example.util.Config -- Test Properties
+3072 [main] INFO  org.example.util.Config -- ---------------
+3072 [main] INFO  org.example.util.Config -- browser=chrome
+3072 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+3072 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+3072 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+3072 [main] INFO  org.example.util.Config -- selenium.grid.url-format=http://%s:4444/wd/hub
+3072 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+3073 [main] INFO  org.example.util.Config -- ---------------
+1272 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2835 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+2899 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+2916 [main] INFO  org.example.util.Config -- Test Properties
+2916 [main] INFO  org.example.util.Config -- ---------------
+2916 [main] INFO  org.example.util.Config -- browser=chrome
+2916 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+2916 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+2917 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+2917 [main] INFO  org.example.util.Config -- selenium.grid.url-format=http://%s:4444/wd/hub
+2917 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+2917 [main] INFO  org.example.util.Config -- ---------------
+1285 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+1983 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+2048 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+2060 [main] INFO  org.example.util.Config -- Test Properties
+2060 [main] INFO  org.example.util.Config -- ---------------
+2061 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+2061 [main] INFO  org.example.util.Config -- browser=chrome
+2061 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+2062 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+2062 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+2062 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+2063 [main] INFO  org.example.util.Config -- ---------------
+2182 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2183 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2182 [TestNG-tests-3] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+14513 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+14514 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+14516 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+1253 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2214 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+2274 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+2279 [main] INFO  org.example.util.Config -- Test Properties
+2280 [main] INFO  org.example.util.Config -- ---------------
+2280 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+2280 [main] INFO  org.example.util.Config -- browser=chrome
+2280 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+2280 [main] INFO  org.example.util.Config -- selenium.grid.enabled=false
+2280 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+2281 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+2281 [main] INFO  org.example.util.Config -- ---------------
+7252 [TestNG-tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+7253 [TestNG-tests-2] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+7255 [TestNG-tests-3] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+7312 [TestNG-tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+7313 [TestNG-tests-2] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+7313 [TestNG-tests-3] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+26444 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+26444 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+26457 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+46537 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 99
+46709 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+46795 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 99
+294  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+562  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+575  [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+576  [main] INFO  org.example.util.Config -- Test Properties
+577  [main] INFO  org.example.util.Config -- ---------------
+577  [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+577  [main] INFO  org.example.util.Config -- browser=chrome
+577  [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+577  [main] INFO  org.example.util.Config -- selenium.grid.enabled=false
+577  [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+577  [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+577  [main] INFO  org.example.util.Config -- ---------------
+1346 [TestNG-tests-3] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+1346 [TestNG-tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+1346 [TestNG-tests-2] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Using chromedriver 148.0.7778.178 (resolved driver for Chrome 148)
+1378 [TestNG-tests-1] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+1378 [TestNG-tests-2] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+1378 [TestNG-tests-3] INFO  i.g.bonigarcia.wdm.WebDriverManager -- Exporting webdriver.chrome.driver as /Users/debkaransinghania/.cache/selenium/chromedriver/mac-arm64/148.0.7778.178/chromedriver
+14913 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+14911 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+14917 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+27638 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 99
+27771 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 99
+27839 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+241  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+424  [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+439  [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+440  [main] INFO  org.example.util.Config -- Test Properties
+441  [main] INFO  org.example.util.Config -- ---------------
+441  [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+441  [main] INFO  org.example.util.Config -- browser=chrome
+441  [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+441  [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+441  [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+441  [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+441  [main] INFO  org.example.util.Config -- ---------------
+461  [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+461  [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+461  [TestNG-tests-3] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+4103 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+4103 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+4103 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+19469 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+19513 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+20140 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+1046 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+2036 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+2076 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+2078 [main] INFO  org.example.util.Config -- Test Properties
+2086 [main] INFO  org.example.util.Config -- ---------------
+2086 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+2086 [main] INFO  org.example.util.Config -- browser=chrome
+2087 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+2094 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+2095 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+2095 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+2095 [main] INFO  org.example.util.Config -- ---------------
+2143 [TestNG-tests-3] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2144 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2146 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+21804 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+21809 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+22729 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+54829 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+55055 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+55348 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+2507 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+3539 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+3587 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+3590 [main] INFO  org.example.util.Config -- Test Properties
+3593 [main] INFO  org.example.util.Config -- ---------------
+3594 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+3594 [main] INFO  org.example.util.Config -- browser=chrome
+3594 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+3594 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+3594 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+3594 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+3594 [main] INFO  org.example.util.Config -- ---------------
+3633 [TestNG-tests-3] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+3633 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+3635 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+16977 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+16976 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+16976 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+42431 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+42595 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+42625 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+1067 [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+1816 [main] INFO  org.testng.internal.Utils -- [TestNG] Running:
+  /Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml
+
+1914 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+1919 [main] INFO  org.example.util.Config -- Test Properties
+1922 [main] INFO  org.example.util.Config -- ---------------
+1923 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+1923 [main] INFO  org.example.util.Config -- browser=chrome
+1923 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+1924 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+1924 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+1924 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+1924 [main] INFO  org.example.util.Config -- ---------------
+2007 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2008 [TestNG-tests-3] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2008 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+14365 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+14366 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+14366 [TestNG-tests-3] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+37378 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+37433 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+37659 [TestNG-tests-3] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+271  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+291  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+536  [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+536  [main] INFO  org.example.util.Config -- Test Properties
+536  [main] INFO  org.example.util.Config -- ---------------
+537  [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+537  [main] INFO  org.example.util.Config -- browser=chrome
+537  [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+537  [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+537  [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+537  [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+537  [main] INFO  org.example.util.Config -- ---------------
+549  [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+2933 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+10288 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+22647 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+25189 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+33641 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+45944 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+48546 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+56423 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+69046 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+69048 [main] INFO  org.example.util.Config -- Test Properties
+69048 [main] INFO  org.example.util.Config -- ---------------
+69048 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+69048 [main] INFO  org.example.util.Config -- browser=chrome
+69048 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+69048 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+69048 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+69048 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+69049 [main] INFO  org.example.util.Config -- ---------------
+69058 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+70884 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+98188 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643101161
+98190 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+103414 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+105256 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+133673 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643137255
+133676 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+138936 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+140330 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-3.json
+170395 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643172942
+170399 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+175667 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+178734 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-4.json
+205195 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643208056
+205197 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+432  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+477  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+882  [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+885  [main] INFO  org.example.util.Config -- Test Properties
+885  [main] INFO  org.example.util.Config -- ---------------
+885  [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+886  [main] INFO  org.example.util.Config -- browser=chrome
+886  [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+886  [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+886  [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+886  [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+887  [main] INFO  org.example.util.Config -- ---------------
+909  [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+909  [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+5256 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+5256 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+20736 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+21053 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+33935 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+47429 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+864  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+908  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+1329 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+1331 [main] INFO  org.example.util.Config -- Test Properties
+1331 [main] INFO  org.example.util.Config -- ---------------
+1331 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+1331 [main] INFO  org.example.util.Config -- browser=chrome
+1331 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+1332 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+1332 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+1332 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+1332 [main] INFO  org.example.util.Config -- ---------------
+1355 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+1355 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+6235 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+6235 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+17296 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+17352 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+29794 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+30787 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+68464 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+84016 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+84018 [main] INFO  org.example.util.Config -- Test Properties
+84019 [main] INFO  org.example.util.Config -- ---------------
+84019 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+84019 [main] INFO  org.example.util.Config -- browser=chrome
+84019 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+84019 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+84019 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+84019 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+84019 [main] INFO  org.example.util.Config -- ---------------
+84021 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+97073 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+138113 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643458038
+138117 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+145566 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+156444 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+186878 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643508858
+186880 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+192412 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+205034 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-3.json
+260102 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643577711
+260112 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+267709 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+279456 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-4.json
+314139 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779643635033
+314141 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD
+633  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/vendor-portal.xml] otherwise TestNG may fail or not work as expected.
+680  [main] WARN  o.testng.xml.TestNGContentHandler -- It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [/Users/debkaransinghania/project_workspace/project/selenium-docker/src/test/resources/test-suites/flight-reservation.xml] otherwise TestNG may fail or not work as expected.
+1156 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+1157 [main] INFO  org.example.util.Config -- Test Properties
+1157 [main] INFO  org.example.util.Config -- ---------------
+1157 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+1157 [main] INFO  org.example.util.Config -- browser=chrome
+1158 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+1158 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+1158 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+1158 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+1158 [main] INFO  org.example.util.Config -- ---------------
+1188 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+1189 [TestNG-tests-1] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+6917 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/mike.json
+6917 [TestNG-tests-1] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/sam.json
+20886 [TestNG-tests-1] INFO  o.e.p.vendorportal.DashboardPage -- Results count 8
+20960 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 10
+33945 [TestNG-tests-2] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+37756 [TestNG-tests-2] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/vendor-portal/john.json
+47205 [TestNG-tests-2] INFO  o.e.p.vendorportal.DashboardPage -- Results count 0
+59894 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: config/default.properties
+59896 [main] INFO  org.example.util.Config -- Test Properties
+59897 [main] INFO  org.example.util.Config -- ---------------
+59897 [main] INFO  org.example.util.Config -- selenium.grid.urlFormat=http://%s:4444/wd/hub
+59897 [main] INFO  org.example.util.Config -- browser=chrome
+59897 [main] INFO  org.example.util.Config -- vendorPortal.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/vendor-app/index.html
+59897 [main] INFO  org.example.util.Config -- selenium.grid.enabled=true
+59897 [main] INFO  org.example.util.Config -- flightReservation.url=https://d1uh9e7cu07ukd.cloudfront.net/selenium-docker/reservation-app/index.html
+59897 [main] INFO  org.example.util.Config -- selenium.grid.hubHost=localhost
+59897 [main] INFO  org.example.util.Config -- ---------------
+59899 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+64632 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-1.json
+94125 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779644064161
+94127 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $584 USD
+99458 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+101890 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-2.json
+128851 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779644099146
+128852 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1169 USD
+134274 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+138518 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-3.json
+179298 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779644149306
+179299 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $1753 USD
+185278 [main] INFO  org.example.tests.AbstractTest -- grid url: http://localhost:4444/wd/hub
+187852 [main] INFO  org.example.util.ResourceLoader -- reading resource from location: test-data/flight-reservation/passenger-4.json
+216751 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Flight Confirmation# : 2026-5-1779644186982
+216753 [main] INFO  o.e.p.f.FlightsConfirmationPage -- Total Price : $2338 USD

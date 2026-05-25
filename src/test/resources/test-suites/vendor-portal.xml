@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >
+<suite name = "vendor-portal" parallel="tests">
+    <test name="user-sam">
+        <parameter name="testDataPath" value="test-data/vendor-portal/sam.json"/>
+        <parameter name="browser" value="firefox"/>
+        <parameter name="expectedPrice" value="$584 USD"/>
+        <classes>
+            <class name="org.example.tests.vendorportal.VendorPortalTest"/>
+        </classes>
+    </test>
+    <test name="user-mike">
+        <parameter name="testDataPath" value="test-data/vendor-portal/mike.json"/>
+        <parameter name="browser" value="chrome"/>
+        <parameter name="expectedPrice" value="$584 USD"/>
+        <classes>
+            <class name="org.example.tests.vendorportal.VendorPortalTest"/>
+        </classes>
+    </test>
+    <test name="user-john">
+        <parameter name="testDataPath" value="test-data/vendor-portal/john.json"/>
+        <parameter name="browser" value="firefox"/>
+        <parameter name="expectedPrice" value="$584 USD"/>
+        <classes>
+            <class name="org.example.tests.vendorportal.VendorPortalTest"/>
+        </classes>
+    </test>
+</suite>

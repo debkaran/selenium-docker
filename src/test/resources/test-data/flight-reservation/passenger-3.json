@@ -1,0 +1,11 @@
+{
+  "firstName": "chef",
+  "lastName": "khaled",
+  "email": "khaled@rai.com",
+  "password": "didi",
+  "street": "101 non main street",
+  "city": "les vegas",
+  "zip": "50001",
+  "passengersCount": "3",
+  "expectedPrice": "$1753 USD"
+}
